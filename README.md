@@ -47,33 +47,9 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YojithaMaddaka&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YojithaMaddaka&theme=tokyonight" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YojithaMaddaka&layout=compact&theme=tokyonight" alt="Top Languages"/>
-</p>
-
----
-
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YojithaMaddaka&theme=darkhub&margin-w=15&margin-h=15" alt="GitHub Trophies"/>
-</p>
-
----
 
 ## 🤝 Let's Connect
 - 💼 [LinkedIn](https://www.linkedin.com/in/yojitha-maddaka-9276a9315)  
-- 📺 [YouTube](https://www.youtube.com/)  
-- ✍️ [Medium](https://medium.com/)  
-- 📸 [Instagram](https://www.instagram.com/)  
 
 ---
 
